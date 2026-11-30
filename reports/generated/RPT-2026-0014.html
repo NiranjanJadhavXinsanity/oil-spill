@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Oil Spill Investigation Report — SPL-2026-0001</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 40px; color: #222; }
+    h1 { color: #0b1f2e; border-bottom: 3px solid #22d3aa; padding-bottom: 8px; }
+    h2 { color: #0b1f2e; margin-top: 28px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+    .meta { color: #666; font-size: 13px; margin-bottom: 24px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; font-size: 14px; }
+    th { background: #0b1f2e; color: #fff; }
+    tr:nth-child(even) { background: #f5f8fa; }
+    .banner { background: #fff7e6; border-left: 5px solid #f59e0b; padding: 12px 16px; margin: 16px 0; }
+    .candidate-list li { margin: 12px 0; }
+    .footer { margin-top: 40px; color: #888; font-size: 12px; border-top: 1px solid #ccc; padding-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Oil Spill Investigation Report — SPL-2026-0001</h1>
+  <div class="meta">
+    Report ID: RPT-2026-0014 &middot; Generated: 2026-09-19 21:39:28<br />
+    Prepared by: SeaSpill Sentinel — SIH 2026 Prototype
+  </div>
+
+  <h2>1. Incident Summary</h2>
+  <table>
+    <tr><th>Spill ID</th><td>SPL-2026-0001</td></tr>
+    <tr><th>Location</th><td>18.509043, 72.872196</td></tr>
+    <tr><th>Area</th><td>7.71 km²</td></tr>
+    <tr><th>Detection confidence</th><td>77.8%</td></tr>
+    <tr><th>Estimated time window</th><td>2026-01-15 11:42:00</td></tr>
+    <tr><th>Status</th><td>investigating</td></tr>
+  </table>
+
+  <h2>2. Vessels Analyzed</h2>
+  <p>3 vessel(s) were present within the investigation radius
+     during or just around the estimated spill window.</p>
+
+  <h2>3. Candidate Vessels (evidence-based correlation)</h2>
+  <table><tr><th>#</th><th>MMSI</th><th>Vessel</th><th>Distance</th><th>Time</th><th>Trajectory</th><th>Behaviour</th><th>Correlation</th></tr><tr><td>1</td><td>312345001</td><td>MV Ocean Spirit</td><td>98.8%</td><td>0.0%</td><td>95.9%</td><td>92.4%</td><td><strong>72.3%</strong></td></tr><tr><td>2</td><td>312345003</td><td>FV Coastal Fisher</td><td>85.3%</td><td>0.0%</td><td>61.8%</td><td>64.4%</td><td><strong>53.8%</strong></td></tr><tr><td>3</td><td>312345002</td><td>MT Petro Pioneer</td><td>67.6%</td><td>0.0%</td><td>37.7%</td><td>34.9%</td><td><strong>36.8%</strong></td></tr></table>
+
+  <h2>4. Conclusion</h2>
+  <div class="banner">
+    <strong>Candidate vessel(s) for further investigation</strong><br />
+    Based on satellite-derived spill location and correlation with historical AIS data (distance proximity, temporal match, trajectory similarity and vessel behaviour), the vessels listed above show the strongest spatial-temporal correlation with the detected spill. They are candidate vessels requiring further investigation. This analysis does not establish legal responsibility.
+  </div>
+
+  <div class="footer">
+    This prototype report uses spatial proximity, temporal correlation,
+    trajectory similarity and vessel behaviour (anomaly) evidence.
+    Correlation scores are prototype design values and are NOT scientifically
+    validated probabilities. This report does not establish legal
+    responsibility — vessels listed are candidate vessels that require further
+    investigation.
+  </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# requirements.txt
+# Core backend dependencies for the SeaSpill Sentinel SIH prototype.
+#
+# Web framework
+fastapi==0.115.2
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# Database (MySQL)
+mysql-connector-python==9.1.0
+python-dotenv==1.0.1
+
+# Data / ML
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+opencv-python==4.10.0.84
+pillow==10.4.0
+
+# Optional, used only for maps / geometry in some utils
+geopandas==1.0.1
+
+# NOTE: PyTorch is intentionally NOT in this list because it is large.
+# If you want to train/use the real U-Net, install it separately:
+#   pip install torch torchvision
+# See spill_detection/README.md

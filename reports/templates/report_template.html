@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>{{REPORT_TITLE}}</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 40px; color: #222; }
+    h1 { color: #0b1f2e; border-bottom: 3px solid #22d3aa; padding-bottom: 8px; }
+    h2 { color: #0b1f2e; margin-top: 28px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+    .meta { color: #666; font-size: 13px; margin-bottom: 24px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; font-size: 14px; }
+    th { background: #0b1f2e; color: #fff; }
+    tr:nth-child(even) { background: #f5f8fa; }
+    .banner { background: #fff7e6; border-left: 5px solid #f59e0b; padding: 12px 16px; margin: 16px 0; }
+    .candidate-list li { margin: 12px 0; }
+    .footer { margin-top: 40px; color: #888; font-size: 12px; border-top: 1px solid #ccc; padding-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>{{REPORT_TITLE}}</h1>
+  <div class="meta">
+    Report ID: {{REPORT_ID}} &middot; Generated: {{GENERATED_AT}}<br />
+    Prepared by: SeaSpill Sentinel — SIH 2026 Prototype
+  </div>
+
+  <h2>1. Incident Summary</h2>
+  <table>
+    <tr><th>Spill ID</th><td>{{SPILL_ID}}</td></tr>
+    <tr><th>Location</th><td>{{SPILL_LOCATION}}</td></tr>
+    <tr><th>Area</th><td>{{SPILL_AREA}}</td></tr>
+    <tr><th>Detection confidence</th><td>{{SPILL_CONFIDENCE}}</td></tr>
+    <tr><th>Estimated time window</th><td>{{SPILL_TIME_WINDOW}}</td></tr>
+    <tr><th>Status</th><td>{{SPILL_STATUS}}</td></tr>
+  </table>
+
+  <h2>2. Vessels Analyzed</h2>
+  <p>{{VESSEL_COUNT}} vessel(s) were present within the investigation radius
+     during or just around the estimated spill window.</p>
+
+  <h2>3. Candidate Vessels (evidence-based correlation)</h2>
+  {{CANDIDATES_TABLE}}
+
+  <h2>4. Conclusion</h2>
+  <div class="banner">
+    <strong>{{CONCUSION_HEADING}}</strong><br />
+    {{CONCLUSION_TEXT}}
+  </div>
+
+  <div class="footer">
+    This prototype report uses spatial proximity, temporal correlation,
+    trajectory similarity and vessel behaviour (anomaly) evidence.
+    Correlation scores are prototype design values and are NOT scientifically
+    validated probabilities. This report does not establish legal
+    responsibility — vessels listed are candidate vessels that require further
+    investigation.
+  </div>
+</body>
+</html>
